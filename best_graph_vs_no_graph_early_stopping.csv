@@ -1,0 +1,55 @@
+dataset,backbone,fold,seed,best_graph_candidate,best_graph_valid_auc,best_graph_test_auc,no_graph_valid_auc,no_graph_test_auc,delta_best_graph_vs_no_graph,relation_types_effective,contains_Epre,contains_Esim,contains_Eco,eco_config_name,notes
+assist2012,dkt,0,42,e_pre,0.6279,0.6171,0.6198,0.6143,0.0028,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,dkt,0,2024,full_lc_mrsg,0.6347,0.6226,0.6304,0.6192,0.0034,Epre+Eco,True,False,True,default,Esim = 0 for ASSIST2012
+assist2012,dkt,0,2025,relation_gated_1,0.6246,0.6152,0.6229,0.616,-0.0008,Epre+Eco,True,False,True,default,Esim = 0 for ASSIST2012
+assist2012,dkt,1,42,e_pre,0.6199,0.6249,0.6194,0.6297,-0.0048,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,dkt,1,2024,e_pre,0.6207,0.624,0.6197,0.6257,-0.0017,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,dkt,1,2025,full_lc_mrsg,0.6195,0.6296,0.6207,0.6251,0.0045,Epre+Eco,True,False,True,default,Esim = 0 for ASSIST2012
+assist2012,dkt,2,42,e_pre,0.6262,0.6246,0.625,0.6215,0.0031,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,dkt,2,2024,e_pre,0.6296,0.6283,0.6205,0.6184,0.0099,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,dkt,2,2025,e_pre,0.6178,0.622,0.618,0.6192,0.0028,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,0,42,e_pre,0.635,0.6216,0.635,0.6216,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,0,2024,e_pre,0.6398,0.6308,0.6398,0.6308,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,0,2025,e_pre,0.6384,0.6275,0.6384,0.6275,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,1,42,e_pre,0.6232,0.6326,0.6232,0.6326,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,1,2024,e_pre,0.6265,0.6342,0.6265,0.6342,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,1,2025,e_pre,0.6245,0.6315,0.6245,0.6315,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,2,42,e_pre,0.6291,0.6298,0.6291,0.6298,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,2,2024,e_pre,0.6303,0.6295,0.6303,0.6295,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+assist2012,simplekt,2,2025,e_pre,0.6342,0.6319,0.6342,0.6319,0.0,Epre,True,False,False,default,Esim = 0 for ASSIST2012
+junyi,dkt,0,42,full_lc_mrsg,0.6689,0.6721,0.6683,0.672,0.0001,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,0,2024,full_lc_mrsg,0.6684,0.6722,0.6675,0.6714,0.0008,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,0,2025,e_pre,0.6672,0.6708,0.6682,0.6719,-0.0011,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,dkt,1,42,relation_gated_1,0.669,0.6627,0.6695,0.6633,-0.0006,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,1,2024,full_lc_mrsg,0.6701,0.6618,0.6704,0.6618,0.0,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,1,2025,full_lc_mrsg,0.6695,0.6616,0.6689,0.6621,-0.0005,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,2,42,e_pre,0.6655,0.6728,0.6661,0.674,-0.0012,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,dkt,2,2024,relation_gated_1,0.666,0.6736,0.6658,0.672,0.0016,Epre+Eco,True,False,True,default,Esim = 0 for JUNYI
+junyi,dkt,2,2025,e_pre,0.6655,0.6733,0.6654,0.6732,0.0001,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,0,42,e_pre,0.6696,0.6725,0.6696,0.6725,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,0,2024,e_pre,0.6702,0.6721,0.6702,0.6721,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,0,2025,e_pre,0.6699,0.673,0.6699,0.673,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,1,42,e_pre,0.6711,0.6632,0.6711,0.6632,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,1,2024,e_pre,0.6699,0.6632,0.6699,0.6632,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,1,2025,e_pre,0.6702,0.6639,0.6702,0.6639,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,2,42,e_pre,0.6676,0.6745,0.6676,0.6745,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,2,2024,e_pre,0.6669,0.6744,0.6669,0.6744,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+junyi,simplekt,2,2025,e_pre,0.6671,0.6747,0.6671,0.6747,0.0,Epre,True,False,False,default,Esim = 0 for JUNYI
+kdd2010,dkt,0,42,e_pre_e_sim,0.8103,0.7647,0.8068,0.7597,0.005,Epre+Esim,True,True,False,eco_c2_balanced,All relations active
+kdd2010,dkt,0,2024,full_lc_mrsg,0.8122,0.7675,0.8124,0.7677,-0.0002,Epre+Esim+Eco,True,True,True,eco_c2_balanced,All relations active
+kdd2010,dkt,0,2025,e_pre,0.8113,0.7653,0.8077,0.7604,0.0049,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,1,42,e_pre,0.7865,0.7807,0.7827,0.7829,-0.0022,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,1,2024,e_pre,0.7906,0.7814,0.7875,0.778,0.0034,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,1,2025,e_pre,0.7876,0.7806,0.7837,0.7762,0.0044,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,2,42,e_pre,0.7784,0.78,0.7778,0.7765,0.0035,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,2,2024,e_pre,0.7813,0.776,0.7788,0.7785,-0.0025,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,dkt,2,2025,e_pre,0.777,0.7769,0.7758,0.7779,-0.001,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,0,42,e_pre,0.8036,0.7576,0.8036,0.7576,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,0,2024,e_pre,0.8059,0.7572,0.8059,0.7572,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,0,2025,e_pre,0.8043,0.7573,0.8043,0.7573,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,1,42,e_pre,0.7841,0.7779,0.7841,0.7779,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,1,2024,e_pre,0.7788,0.7706,0.7788,0.7706,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,1,2025,e_pre,0.7822,0.7746,0.7822,0.7746,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,2,42,e_pre,0.7733,0.7747,0.7733,0.7747,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,2,2024,e_pre,0.7735,0.774,0.7735,0.774,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
+kdd2010,simplekt,2,2025,e_pre,0.7737,0.7755,0.7737,0.7755,0.0,Epre,True,False,False,eco_c2_balanced,All relations active
