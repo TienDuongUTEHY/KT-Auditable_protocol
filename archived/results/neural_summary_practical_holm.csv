@@ -1,0 +1,13 @@
+dataset,backbone,comparison_type,n_runs,mean_delta_auc,ci95_low,ci95_high,raw_p,holm_p,practical_threshold,classification,selected_no_graph_count,non_graph_candidate_count,notes
+assist2012,dkt,selected_config_vs_no_graph,9,0.0013222222222222222,-0.0011,0.004,0.3672734806972981,1.0,0.005,diagnostic negligible,2,7,Validation-based model selection
+assist2012,simplekt,selected_config_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,selection-no-graph tautology; governance selection outcome,9,0,Validation-based model selection
+junyi,dkt,selected_config_vs_no_graph,9,0.00022222222222222223,-0.0001,0.0006,0.30917800702550646,1.0,0.005,diagnostic negligible,5,4,Validation-based model selection
+junyi,simplekt,selected_config_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,selection-no-graph tautology; governance selection outcome,9,0,Validation-based model selection
+kdd2010,dkt,selected_config_vs_no_graph,9,0.0017222222222222222,-0.0003,0.0036,0.135663264312874,1.0,0.005,diagnostic negligible,1,8,Validation-based model selection
+kdd2010,simplekt,selected_config_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,selection-no-graph tautology; governance selection outcome,9,0,Validation-based model selection
+assist2012,dkt,best_available_graph_vs_no_graph,9,0.0021333333333333334,-0.0004,0.0048,0.16552957343464433,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
+assist2012,simplekt,best_available_graph_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
+junyi,dkt,best_available_graph_vs_no_graph,9,-8.888888888888887e-05,-0.0006,0.0005,0.7733432422109827,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
+junyi,simplekt,best_available_graph_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
+kdd2010,dkt,best_available_graph_vs_no_graph,9,0.0016999999999999997,-0.0003,0.0036,0.14171162828284345,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
+kdd2010,simplekt,best_available_graph_vs_no_graph,9,0.0,0.0,0.0,1.0,1.0,0.005,diagnostic negligible,0,9,Forced best validation candidate
